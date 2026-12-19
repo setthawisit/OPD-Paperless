@@ -3,6 +3,12 @@
 
 Hospital Information System Design & Interactive UI Prototype
 
+## Interactive Figma Prototype
+
+Explore the interactive UI prototype and outpatient management workflows.
+
+[View OPD Paperless on Figma](https://www.figma.com/design/uUK2cbmKzYpNls7OHukODe/OPD-Paperless---UI-Prototype--1.11----Report-Forms--1.12---Copy-?node-id=2020-1013&t=2akgUj21f4UtXen9-1)
+
 ## Project Overview
 
 OPD Paperless is an academic project developed for the System Analysis and Design course at King Mongkut's University of Technology North Bangkok (KMUTNB) in 2026.
