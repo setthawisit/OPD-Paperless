@@ -43,3 +43,23 @@ The project focuses on designing an outpatient management information system bas
 - Status: System Design and Interactive Prototype
 
 This project is an academic prototype and has not been deployed as a production hospital system.
+
+## UI Prototype Screenshots
+
+### Login Screen
+![Login Screen](./OPD%20Login.png)
+
+### User Information
+![User Information](./OPD%20User%20Info.png)
+
+### User Ticket
+![User Ticket](./OPD%20User%20Ticket.png)
+
+### User Loading Screen
+![User Loading Screen](./OPD%20User%20Loading.png)
+
+### Developer Menu
+![Developer Menu](./OPD%20Dev%20Menu.png)
+
+### Developer Interface
+![Developer Interface](./OPD%20Dev.png)
