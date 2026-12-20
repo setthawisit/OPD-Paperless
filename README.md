@@ -9,6 +9,14 @@ Explore the interactive UI prototype and outpatient management workflows.
 
 [View OPD Paperless on Figma](https://www.figma.com/design/uUK2cbmKzYpNls7OHukODe/OPD-Paperless---UI-Prototype--1.11----Report-Forms--1.12---Copy-?node-id=2020-1013&t=2akgUj21f4UtXen9-1)
 
+
+## Data Flow Diagram (DFD)
+
+The Data Flow Diagram illustrates the flow of information between users, system processes, and data stores within the OPD Paperless system.
+
+[View Data Flow Diagram (DFD)](https://kmutnbacth-my.sharepoint.com/:u:/g/personal/s6704022610517_kmutnb_ac_th/cQpFn3dxvMt6RKDxp1rpBjNdEgUDk0-HP2aZBA7jLyLKkVHJ3w)
+
+
 ## Project Overview
 
 OPD Paperless is an academic project developed for the System Analysis and Design course at King Mongkut's University of Technology North Bangkok (KMUTNB) in 2026.
