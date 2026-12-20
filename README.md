@@ -3,6 +3,7 @@
 
 Hospital Information System Design & Interactive UI Prototype
 
+
 ## Interactive Figma Prototype
 
 Explore the interactive UI prototype and outpatient management workflows.
@@ -15,7 +16,6 @@ Explore the interactive UI prototype and outpatient management workflows.
 The Data Flow Diagram illustrates the flow of information between users, system processes, and data stores within the OPD Paperless system.
 
 [View Data Flow Diagram (DFD)](https://kmutnbacth-my.sharepoint.com/:u:/g/personal/s6704022610517_kmutnb_ac_th/cQpFn3dxvMt6RKDxp1rpBjNdEgUDk0-HP2aZBA7jLyLKkVHJ3w)
-
 
 ## Project Overview
 
@@ -57,6 +57,14 @@ The project focuses on designing an outpatient management information system bas
 - Status: System Design and Interactive Prototype
 
 This project is an academic prototype and has not been deployed as a production hospital system.
+
+
+## Project Documentation & Report
+
+The full project report covers requirements analysis, system design, UML diagrams, data flow diagrams, database design, and UI prototyping for the OPD Paperless system.
+
+[View Full Project Report](https://docs.google.com/document/d/1hWYv4tQxSaQU94K0RoHC365Z_OjO-_5A/edit?usp=sharing&ouid=118242025120911485464&rtpof=true&sd=true)
+
 
 ## UI Prototype Screenshots
 
